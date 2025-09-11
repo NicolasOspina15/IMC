@@ -12,10 +12,14 @@ public class Main {
         int opcion;
 
         do {
+            System.out.println("____________________________________________________");
             System.out.println("-----Escoje la opcion que desees realizar-----");
             System.out.println("1. 2 dados");
             System.out.println("2. 3 dados");
             System.out.println("3. Calculadora IMC");
+            System.out.println("4. Carrera");
+            System.out.println("0. Salir");
+            System.out.println("_____________________________________________________");
             opcion = teclado.nextInt();
 
             switch (opcion) {
@@ -27,6 +31,10 @@ public class Main {
                     break;
                 case 3:
                     System.out.println(IMC());
+                    break;
+                case 4:
+                    System.out.println(Carrera());
+                    break;
             }
         } while (opcion != 0); {
 
@@ -159,5 +167,45 @@ public class Main {
         }
         return "Tu peso es: " +peso+ " Tu estatura es: " +estatura+ " Tu masa es: " +masa;
     }
+
+    public static  String Carrera() {
+
+        Random aleatorio = new Random();
+        int C1, C2, pasos1=0, pasos2=0;
+
+        for (int i=1; i<=100; i++) {
+            C1 = aleatorio.nextInt((6 - 1) + 1) + 1;
+            System.out.println("Numero generado corredor 1");
+            pasos1 += C1;
+            System.out.println(+C1);
+            if (C1 == 6) {
+                pasos1 -= 8;
+            }
+
+
+            C2 = aleatorio.nextInt((6 - 1) + 1) + 1;
+            System.out.println("Numero generado corredor 2");
+            pasos2 += C2;
+            System.out.println(+C2);
+            if (C2 == 6) {
+                pasos2 -= 8;
+            }
+
+            System.out.println("-----------------------------------");
+            System.out.println("Total pasos Corredor 1: " + pasos1);
+            System.out.println("Total pasos Corredor 2: " + pasos2);
+            System.out.println("-----------------------------------");
+            if (pasos1 >= 50) {
+                System.out.println("El ganador es el corredor 1 :)");
+                break;
+            } else if (pasos2 >= 50) {
+                System.out.println("El ganador es el corredor 2 :)");
+                break;
+            }
+        }
+
+        return "";
+    }
+
 
 }
