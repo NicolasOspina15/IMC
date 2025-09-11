@@ -17,7 +17,8 @@ public class Main {
             System.out.println("1. 2 dados");
             System.out.println("2. 3 dados");
             System.out.println("3. Calculadora IMC");
-            System.out.println("4. Carrera");
+            System.out.println("4. Calculadora normal");
+            System.out.println("5. Carrera");
             System.out.println("0. Salir");
             System.out.println("_____________________________________________________");
             opcion = teclado.nextInt();
@@ -33,11 +34,13 @@ public class Main {
                     System.out.println(IMC());
                     break;
                 case 4:
+                    System.out.println(Calculadora());
+                case 5:
                     System.out.println(Carrera());
                     break;
             }
         } while (opcion != 0); {
-
+            System.out.println("Gracias por ver :)");
         }
         return "";
     }
@@ -166,6 +169,43 @@ public class Main {
             System.out.println("Obesidad de tipo 4, obesidad extrema");
         }
         return "Tu peso es: " +peso+ " Tu estatura es: " +estatura+ " Tu masa es: " +masa;
+    }
+
+    public static String Calculadora () {
+
+        Scanner teclado = new Scanner(System.in);
+        int a, b, operacion;
+
+        operacion = teclado.nextInt();
+        do {
+            switch (operacion) {
+                case 1:
+                    int suma;
+                    a = teclado.nextInt();
+                    b = teclado.nextInt();
+                    suma = a + b;
+                    System.out.println(+suma);
+                    break;
+                case 2:
+                    int resta;
+                    a = teclado.nextInt();
+                    b = teclado.nextInt();
+                    resta = a - b;
+                    System.out.println(+resta);
+                    break;
+                case 3:
+                    int multiplicacion;
+                    a = teclado.nextInt();
+                    b = teclado.nextInt();
+                    multiplicacion = a * b;
+                    System.out.println(+multiplicacion);
+                    break;
+
+            }
+        } while (operacion != 0); {
+            System.out.println("Gracias por ver :)");
+        }
+        return "";
     }
 
     public static  String Carrera() {
