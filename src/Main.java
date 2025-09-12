@@ -176,29 +176,41 @@ public class Main {
         Scanner teclado = new Scanner(System.in);
         int a, b, operacion;
 
-        operacion = teclado.nextInt();
+
         do {
+
+            System.out.println("1. suma");
+            System.out.println("2. resta");
+            System.out.println("3. multiplicacion");
+            System.out.println("0. salir");
+            operacion = teclado.nextInt();
             switch (operacion) {
                 case 1:
                     int suma;
+                    System.out.println("Ingrese su primer numero");
                     a = teclado.nextInt();
+                    System.out.println("Ingrese su segundo numero");
                     b = teclado.nextInt();
                     suma = a + b;
-                    System.out.println(+suma);
+                    System.out.println("El resultado de la suma es: "+suma);
                     break;
                 case 2:
                     int resta;
+                    System.out.println("Ingrese su primer numero");
                     a = teclado.nextInt();
+                    System.out.println("Ingrese su segundo numero");
                     b = teclado.nextInt();
                     resta = a - b;
-                    System.out.println(+resta);
+                    System.out.println("El rsultado de la resta es: "+resta);
                     break;
                 case 3:
                     int multiplicacion;
+                    System.out.println("Ingrese su primer numero");
                     a = teclado.nextInt();
+                    System.out.println("Ingrese su segundo numero");
                     b = teclado.nextInt();
                     multiplicacion = a * b;
-                    System.out.println(+multiplicacion);
+                    System.out.println("El resultado de la multiplicacion es: "+multiplicacion);
                     break;
 
             }
